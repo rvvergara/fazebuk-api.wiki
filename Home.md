@@ -5,3 +5,4 @@ Table of Contents
 1. Project summary
 2. Endpoints
 - [Creating a User](https://github.com/rvvergara/fazebuk-api/wiki/User-signup)
+- [Signing in a user](https://github.com/rvvergara/fazebuk-api/wiki/User-Sign-in)
